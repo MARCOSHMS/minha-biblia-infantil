@@ -8,7 +8,7 @@ from google.genai import types
 from PIL import Image
 
 ARQUIVO_JSON = "historias.json"
-PASTA_SAIDA = os.path.join("assets", "historias")
+PASTA_SAIDA = "assets"
 IMAGENS_POR_HISTORIA = 5
 MODELO_IMAGEM = os.getenv("GEMINI_IMAGE_MODEL", "gemini-2.5-flash-image")
 
@@ -31,6 +31,8 @@ def validar_historias(historias):
             nome = (img.get("arquivo") or "").strip()
             if not nome:
                 erros.append(f"{hid}: imagem sem campo 'arquivo'")
+            elif not nome.lower().endswith((".jpg", ".jpeg")):
+                erros.append(f"{hid}: arquivo '{nome}' deve terminar em .jpg")
             else:
                 todos_arquivos.append(nome)
 
@@ -94,8 +96,8 @@ def executar():
                 if resp.candidates and resp.candidates[0].content and resp.candidates[0].content.parts:
                     for part in resp.candidates[0].content.parts:
                         if part.inline_data:
-                            imagem = Image.open(BytesIO(part.inline_data.data))
-                            imagem.save(destino, format="WEBP", quality=85)
+                            imagem = Image.open(BytesIO(part.inline_data.data)).convert("RGB")
+                            imagem.save(destino, format="JPEG", quality=85, optimize=True)
                             salvou = True
                             break
 
