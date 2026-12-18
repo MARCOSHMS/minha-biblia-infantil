@@ -5,15 +5,15 @@
     "testamento": "Antigo Testamento",
     "secoes": [
       { "tipo": "texto", "conteudo": "No princípio, Deus criou o céu e a terra com amor e ordem." },
-      { "tipo": "imagem", "arquivo": "hist_1_pag_1.webp", "prompt": "Amanhecer dourado sobre montanhas e mar calmo, céu limpo e luminoso, estilo livro infantil." },
+      { "tipo": "imagem", "arquivo": "hist_1_pag_0.jpg", "prompt": "Amanhecer dourado sobre montanhas e mar calmo, céu limpo e luminoso, estilo livro infantil." },
       { "tipo": "texto", "conteudo": "A luz separou-se das trevas e o céu abriu espaço para as nuvens." },
-      { "tipo": "imagem", "arquivo": "hist_1_pag_2.webp", "prompt": "Céu azul com nuvens leves e raios de sol iluminando um vale verde tranquilo." },
+      { "tipo": "imagem", "arquivo": "hist_1_pag_1.jpg", "prompt": "Céu azul com nuvens leves e raios de sol iluminando um vale verde tranquilo." },
       { "tipo": "texto", "conteudo": "Surgiram as plantas, flores e árvores frutíferas cheias de vida." },
-      { "tipo": "imagem", "arquivo": "hist_1_pag_3.webp", "prompt": "Jardim exuberante com árvores frutíferas, flores coloridas e riacho cristalino." },
+      { "tipo": "imagem", "arquivo": "hist_1_pag_2.jpg", "prompt": "Jardim exuberante com árvores frutíferas, flores coloridas e riacho cristalino." },
       { "tipo": "texto", "conteudo": "O sol iluminou o dia, e a lua com as estrelas guiaram a noite." },
-      { "tipo": "imagem", "arquivo": "hist_1_pag_4.webp", "prompt": "Céu estrelado com lua crescente suave sobre colinas silenciosas à noite." },
+      { "tipo": "imagem", "arquivo": "hist_1_pag_3.jpg", "prompt": "Céu estrelado com lua crescente suave sobre colinas silenciosas à noite." },
       { "tipo": "texto", "conteudo": "Peixes, aves e animais encheram a terra; no sétimo dia, Deus abençoou o descanso." },
-      { "tipo": "imagem", "arquivo": "hist_1_pag_5.webp", "prompt": "Animais em harmonia ao redor de um lago ao entardecer, clima sereno e acolhedor." }
+      { "tipo": "imagem", "arquivo": "hist_1_pag_4.jpg", "prompt": "Animais em harmonia ao redor de um lago ao entardecer, clima sereno e acolhedor." }
     ]
   },
   {
@@ -22,15 +22,15 @@
     "testamento": "Antigo Testamento",
     "secoes": [
       { "tipo": "texto", "conteudo": "Noé ouviu o chamado de Deus e começou a construir a grande arca de madeira." },
-      { "tipo": "imagem", "arquivo": "hist_2_pag_1.webp", "prompt": "Noé medindo e organizando tábuas de madeira em um campo verde com ferramentas simples da antiguidade." },
+      { "tipo": "imagem", "arquivo": "hist_2_pag_0.jpg", "prompt": "Noé medindo e organizando tábuas de madeira em um campo verde com ferramentas simples da antiguidade." },
       { "tipo": "texto", "conteudo": "Com paciência e fé, a estrutura ficou pronta para abrigar a família e os animais." },
-      { "tipo": "imagem", "arquivo": "hist_2_pag_2.webp", "prompt": "Grande arca de madeira concluída em vale amplo sob céu azul claro." },
+      { "tipo": "imagem", "arquivo": "hist_2_pag_1.jpg", "prompt": "Grande arca de madeira concluída em vale amplo sob céu azul claro." },
       { "tipo": "texto", "conteudo": "Casais de animais caminharam em paz e entraram pela rampa da arca." },
-      { "tipo": "imagem", "arquivo": "hist_2_pag_3.webp", "prompt": "Casais de animais subindo em fila tranquila pela rampa de madeira da arca." },
+      { "tipo": "imagem", "arquivo": "hist_2_pag_2.jpg", "prompt": "Casais de animais subindo em fila tranquila pela rampa de madeira da arca." },
       { "tipo": "texto", "conteudo": "Durante a chuva, a arca permaneceu segura flutuando sobre as águas." },
-      { "tipo": "imagem", "arquivo": "hist_2_pag_4.webp", "prompt": "Arca de madeira flutuando em águas calmas sob nuvens com feixe de luz no horizonte." },
+      { "tipo": "imagem", "arquivo": "hist_2_pag_3.jpg", "prompt": "Arca de madeira flutuando em águas calmas sob nuvens com feixe de luz no horizonte." },
       { "tipo": "texto", "conteudo": "Quando as águas baixaram, o arco-íris apareceu no céu como sinal da aliança de Deus." },
-      { "tipo": "imagem", "arquivo": "hist_2_pag_5.webp", "prompt": "Arco-íris brilhante sobre colinas verdes e animais em terra firme ao sol." }
+      { "tipo": "imagem", "arquivo": "hist_2_pag_4.jpg", "prompt": "Arco-íris brilhante sobre colinas verdes e animais em terra firme ao sol." }
     ]
   }
 ]
