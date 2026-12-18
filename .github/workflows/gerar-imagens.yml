@@ -1,0 +1,44 @@
+name: Gerar Ilustrações da Bíblia
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install google-genai pillow
+
+      - name: Gerar imagens que faltam
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL || 'gemini-2.5-flash-image' }}
+        run: python baixar_ilustracoes.py
+
+      - name: Salvar imagens no repositório
+        run: |
+          if [ ! -d assets/historias ]; then
+            echo "Pasta assets/historias ainda não foi criada."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/historias/
+          if git diff --staged --quiet; then
+            echo "Nenhuma imagem nova para salvar."
+          else
+            git commit -m "chore: adiciona ilustrações WebP em assets/historias"
+            git push
+          fi
