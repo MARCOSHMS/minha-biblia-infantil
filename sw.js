@@ -1,4 +1,4 @@
-const CACHE_NAME = 'biblia-cache-v5';
+const CACHE_NAME = 'biblia-cache-v7';
 const urlsToCache = [
   './',
   'index.html',
